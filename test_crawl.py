@@ -1,6 +1,5 @@
 import unittest
 
-
 from crawl import (
     extract_page_data,
     get_first_paragraph_from_html,
@@ -124,7 +123,6 @@ class TestCrawl(unittest.TestCase):
         ]
         self.assertEqual(actual, expected)
 
-
     def test_extract_page_data_basic(self) -> None:
         input_url = "https://crawler-test.com"
         input_body = """<html><body>
@@ -168,11 +166,6 @@ class TestCrawl(unittest.TestCase):
             "image_urls": [],
         }
         self.assertEqual(actual, expected)
-
-
-
-
-
 
 
 if __name__ == "__main__":
